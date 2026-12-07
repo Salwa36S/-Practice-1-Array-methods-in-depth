@@ -11,5 +11,7 @@
 // [70, 9, 100, 25]
 
 const scores = [70, 9, 100, 25];
-
+console.log( scores.slice().sort((a , b) => a - b))
+console.log( scores.slice().sort((a , b) => b - a))
+console.log( scores)
 // your code
