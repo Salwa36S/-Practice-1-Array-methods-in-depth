@@ -14,4 +14,8 @@ const users = [
   { name: "Ali", age: 27, city: "Salalah" },
 ];
 
+const sumUsersAges = users.reduce((sum , user) => sum + user.age , 0)
+let numberOfus = users.length
+console.log(sumUsersAges / numberOfus)
+
 // your code
