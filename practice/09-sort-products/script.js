@@ -17,4 +17,7 @@ const products = [
   { name: "Webcam", price: 25, inStock: true },
 ];
 
+const productPric = products.slice().sort((a , b) => a.price - b.price).map((p) => p.name)
+console.log(productPric)
+console.log(products[0].name)
 // your code
