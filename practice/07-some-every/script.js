@@ -14,5 +14,8 @@ const users = [
   { name: "Sara", age: 31, city: "Muscat" },
   { name: "Ali", age: 27, city: "Salalah" },
 ];
+console.log(users.some((u) => u.age < 18))
+//console.log(users.filter((u) => u.age < 18))
+console.log(users.every((u) => u.city == "Muscat"))
 
 // your code
