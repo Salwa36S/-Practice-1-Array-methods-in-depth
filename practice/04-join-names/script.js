@@ -15,4 +15,8 @@ const products = [
   { name: "Monitor", price: 60 },
 ];
 
+const prodNames = products.map((p)=> p.name).join(",")
+console.log(prodNames)
+const produPrice = products.map((p) => p.price).join("+")
+console.log(produPrice)
 // your code
