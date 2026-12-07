@@ -13,5 +13,6 @@ const users = [
   { name: "Sara", age: 31, city: "Muscat" },
   { name: "Ali", age: 27, city: "Salalah" },
 ];
-
+const getingUsers = users.map((u) => `${u.name} (${u.age})`)
+console.log(getingUsers)
 // your code
