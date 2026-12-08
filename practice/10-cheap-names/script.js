@@ -14,5 +14,6 @@ const products = [
   { name: "Cable", price: 3, inStock: true },
   { name: "Webcam", price: 25, inStock: true },
 ];
-
+const produCost = products.filter((p)=> p.price < 20 && p.inStock).map((p) => p.name)
+console.log(produCost)
 // your code
