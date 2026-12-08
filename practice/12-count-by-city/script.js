@@ -8,11 +8,24 @@
 // Expected result:
 // {"Muscat": 2, "Sohar": 1, "Salalah": 1}
 
+
 const users = [
   { name: "Aisha", age: 25, city: "Muscat" },
   { name: "Omar", age: 17, city: "Sohar" },
   { name: "Sara", age: 31, city: "Muscat" },
   { name: "Ali", age: 27, city: "Salalah" },
 ];
+
+const livingCity = users.reduce((countcit, c) => {
+  if (countcit[c.city]) {
+    countcit[c.city] += 1;
+  } else {
+    countcit[c.city] = 1;
+  }
+
+  return countcit;
+}, {});
+
+console.log(livingCity);
 
 // your code
