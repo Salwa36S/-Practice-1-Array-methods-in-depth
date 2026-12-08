@@ -16,4 +16,17 @@ const products = [
   { name: "Webcam", price: 25, inStock: true },
 ];
 
+
 // your code
+
+const products = [
+  { name: "Keyboard", price: 12, inStock: true },
+  { name: "Mouse", price: 5, inStock: false },
+  { name: "Monitor", price: 60, inStock: true },
+  { name: "Cable", price: 3, inStock: true },
+  { name: "Webcam", price: 25, inStock: true },
+];
+
+const mostExp = products.slice().sort((a, b) => b.price - a.price).slice(0, 3).map((product) => product.name);
+
+console.log(topThree);
